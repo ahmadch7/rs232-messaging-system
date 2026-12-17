@@ -1,0 +1,8 @@
+The best time to test the link was yesterday. The next best time is now.
+A message sent is not a message received until the CRC says PASS.
+Start the receiver first.
+Two stations, one cable, zero excuses.
+Every byte you save with compression is a byte you never have to send.
+The project will finish on time.
+A null-modem cable crosses TX and RX, and paths.
+Check the baud rate before you blame the code.

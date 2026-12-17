@@ -1,0 +1,27 @@
+# ---- Build output: never commit these, they are rebuilt on every laptop ----
+out/
+build/
+.vs/
+CMakeSettings.json
+CMakeUserPresets.json
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.tlog
+*.log
+*.exe
+
+# ---- Audio recordings and other scratch data ----
+*.dat
+*.wav
+
+# ---- Office lock files (appear while a Word/Excel file is open) ----
+~$*
